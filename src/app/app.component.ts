@@ -26,17 +26,17 @@ export class AppComponent implements AfterViewInit {
       description: 'Application for managing sales and adding products for an ice cream shop.',
       badge: 'Desktop App',
       technologies: ['Java', 'JavaFX', 'MySQL'],
-      coverImage: 'assets/grafico.png',
+      coverImage: 'assets/images/iceCreamPos/grafico.png', 
       carouselImages: [
-        'src/assets/login.png',
-        'src/assets/venta.png',
-        'src/assets/producto.png',
-        'src/assets/bajo-stock.png',
-        'src/assets/auditoria.png',
-        'src/assets/retiro.png',
-        'src/assets/dashboard.png',
-        'src/assets/cierre.png',
-        'assets/grafico.png',
+        'assets/images/iceCreamPos/login.png',
+        'assets/images/iceCreamPos/venta.png',         // Se quitó 'assets/' incorrecto, se puso la ruta completa
+        'assets/images/iceCreamPos/producto.png',      // Se quitó 'src/'
+        'assets/images/iceCreamPos/bajo-stock.png',    // Se quitó 'src/'
+        'assets/images/iceCreamPos/auditoria.png',     // Se quitó 'src/'
+        'assets/images/iceCreamPos/retiro.png',        // Se quitó 'src/'
+        'assets/images/iceCreamPos/dashboard.png',     // Se quitó 'src/'
+        'assets/images/iceCreamPos/cierre.png',        // Se quitó 'src/'
+        'assets/images/iceCreamPos/grafico.png',       // Ruta corregida
       ]
     },
     // ── Add more projects here, copying the block above ──
