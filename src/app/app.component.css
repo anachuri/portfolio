@@ -39,6 +39,17 @@
   }
 }
 
+/* Modifica tus clases para que no se ejecuten solas */
+.reveal-hidden {
+    opacity: 0;
+}
+
+/* Tu animación de Animista se mantiene igual, 
+   pero se aplicará mediante la directiva */
+.fade-in {
+    animation: fade-in 1.2s linear both;
+}
+
 .fade-in {
 	-webkit-animation: fade-in 1.2s linear both;
 	        animation: fade-in 1.2s linear both;

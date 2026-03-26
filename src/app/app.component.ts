@@ -25,7 +25,7 @@ export class AppComponent implements AfterViewInit {
       title: 'Sistema de ventas',
       description: 'Gestor de ventas y carga de productos para heladeria',
       badge: 'App de Escritorio',
-      technologies: ['Java', 'JavaFX', 'MySQL', 'Windows','Linux','Mac'],
+      technologies: ['Java', 'JavaFX', 'MySQL', 'Windows','Linux','MacOS'],
       coverImage: 'assets/images/iceCreamPos/grafico.png', 
       carouselImages: [
         'assets/images/iceCreamPos/login.png',
