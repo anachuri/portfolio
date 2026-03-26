@@ -4,7 +4,7 @@
             <div class="row justify-content-center">
                 <div class="col-md-12 col-lg-9"> 
                     <h1 class="mbr-section-title mbr-fonts-style mb-4 display-1" style="text-align: center;">
-                        <strong>Maximiliano Anachuri</strong>
+                        <strong class="tracking-in-expand">Maximiliano Anachuri</strong>
                     </h1>
 
                     <p class="mbr-text mbr-fonts-style mb-4 display-7">
@@ -31,8 +31,8 @@
       "></div>
     </div>
     <section data-bs-version="5.1" class="header1 cid-tJS9vXDdRK" id="aboutme">
-        <div class="container">
-            <div class="row justify-content-center">
+        <div class="container ">
+            <div class="row justify-content-center fade-in">
                 <div class="col-12 col-md-12 col-lg-7 image-wrapper">
                     <canvas id="solarSphere" style="width:100%; height:400px;"></canvas>
                 </div>
@@ -53,7 +53,7 @@
         </div>
     </section>
 
-    <section class="features4" style="background-color: #2B7A69; padding-bottom: 20px;padding-top: 20px;" id="proyects">
+    <section class="features4 fade-in" style="background-color: #2B7A69; padding-bottom: 20px;padding-top: 20px;" id="proyects">
   <div class="container">
     <div class="row justify-content-center mb-4">
       <div class="col-12 text-center">
@@ -277,16 +277,26 @@
         <p style="margin: 0;text-align: center;" class="display-7">&#8204;</p><a style="z-index:1"
             href="https://mobirise.com/builder/ai-website-builder.html">AI Website Software</a>
     </section>
-    <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/smoothscroll/smooth-scroll.js"></script>
-    <script src="assets/ytplayer/index.js"></script>
-    <script src="assets/masonry/masonry.pkgd.min.js"></script>
-    <script src="assets/imagesloaded/imagesloaded.pkgd.min.js"></script>
-    <script src="assets/theme/js/script.js"></script>
-    <script src="assets/gallery/player.min.js"></script>
-    <script src="assets/gallery/script.js"></script>
-    <script src="assets/formoid/formoid.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        // Cuando el elemento entra en pantalla, añadimos la clase
+        entry.target.classList.add("is-visible");
+        // Si quieres que solo se anime una vez, dejamos de observar:
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.1 // Se activa cuando el 10% del elemento es visible
+  });
 
+  // Seleccionamos todos los elementos con la clase .fade-in
+  const elements = document.querySelectorAll(".fade-in");
+  elements.forEach((el) => observer.observe(el));
+});
+    </script>
 
     <input name="animation" type="hidden">
 </body>
