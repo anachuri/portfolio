@@ -37,9 +37,26 @@
               }
             ],
             "styles": [
-              "src/styles.css"
-            ],
-            "scripts": []
+    "src/assets/bootstrap/css/bootstrap.min.css",
+    "src/assets/web/assets/mobirise-icons2/mobirise2.css",
+    "src/assets/animatecss/animate.css",
+    "src/assets/socicon/css/styles.css",
+    "src/assets/theme/css/style.css",
+    "src/assets/gallery/style.css",
+    "src/assets/mobirise/css/mbr-additional.css",
+    "src/styles.css",
+    "src/app/app.component.css",
+    "src/assets/card.css"
+  ],
+  "scripts": [
+    "src/assets/bootstrap/js/bootstrap.bundle.min.js",
+    "src/assets/smoothscroll/smooth-scroll.js",
+    "src/assets/masonry/masonry.pkgd.min.js",
+    "src/assets/imagesloaded/imagesloaded.pkgd.min.js",
+    "src/assets/gallery/script.js",
+    "src/assets/theme/js/script.js"
+  ]
+
           },
           "configurations": {
             "production": {
@@ -102,5 +119,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }
