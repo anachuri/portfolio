@@ -22,10 +22,10 @@ export class AppComponent implements AfterViewInit {
   // ─── PROJECTS ───────────────────────────────────────────
   projects: Project[] = [
     {
-      title: 'Sales System for Ice Cream Shop',
-      description: 'Application for managing sales and adding products for an ice cream shop.',
-      badge: 'Desktop App',
-      technologies: ['Java', 'JavaFX', 'MySQL'],
+      title: 'Sistema de ventas',
+      description: 'Gestor de ventas y carga de productos para heladeria',
+      badge: 'App de Escritorio',
+      technologies: ['Java', 'JavaFX', 'MySQL', 'Windows','Linux','Mac'],
       coverImage: 'assets/images/iceCreamPos/grafico.png', 
       carouselImages: [
         'assets/images/iceCreamPos/login.png',
