@@ -1,0 +1,165 @@
+.portfolio-cards {
+    margin-top: 2rem;
+}
+
+/* Card base */
+.portfolio-card {
+    border-radius: 1rem;
+    overflow: hidden;
+    background: #fff;
+    transition: transform .25s ease, box-shadow .25s ease;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+
+    /* 👇 NUEVO: escala base de tipografía */
+    font-size: 1.05rem;
+}
+
+/* Hover */
+.portfolio-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .15);
+}
+
+/* Imagen */
+.img-wrapper {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+.portfolio-card:hover .img-wrapper img {
+    transform: scale(1.08);
+}
+
+/* Body */
+.portfolio-card .card-body {
+    padding: 1.5rem;
+    /* 👈 un poco más de aire */
+}
+
+/* Título */
+.portfolio-card .card-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    /* 👈 más presencia */
+    margin-bottom: 0.5rem;
+}
+
+/* Texto */
+.portfolio-card .card-text {
+    font-size: 1rem;
+    /* antes .9rem */
+    line-height: 1.6;
+    /* mejora legibilidad */
+}
+
+/* Badges generales */
+.portfolio-card .badge {
+    font-size: 0.8rem;
+}
+
+/* Tech stack */
+.tech-stack .badge {
+    font-size: 0.75rem;
+    margin-right: 0.35rem;
+}
+
+/* Botón */
+.portfolio-card .btn {
+    border-radius: 999px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    padding: 0.45rem 1.2rem;
+}
+
+/* Responsive fino */
+@media (max-width: 576px) {
+    .portfolio-card {
+        font-size: 1rem;
+    }
+
+    .portfolio-card .card-title {
+        font-size: 1.15rem;
+    }
+}
+
+/* ================= MODAL ================= */
+
+.custom-modal {
+    max-width: 100vw;
+    margin: 0;
+}
+
+.custom-modal-content {
+    background: transparent;
+    border: none;
+    height: 100vh;
+}
+
+.custom-modal-body {
+    height: 100vh;
+    padding: 0;
+    overflow: hidden; /* ❗ elimina scrollbar */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ================= CAROUSEL ================= */
+
+.carousel-wrapper {
+    position: relative;
+    width: 90vw;
+    height: 90vh;   /* 🔑 UNA sola altura controlada */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel,
+.carousel-inner,
+.carousel-item {
+    width: 100%;
+    height: 100%;
+}
+
+/* ================= IMÁGENES ================= */
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;   /* imagen grande sin recorte */
+    display: block;
+}
+
+/* ================= CONTROLES ================= */
+
+.custom-control {
+    width: 60px;
+    opacity: 1;
+}
+
+.carousel-control-prev.custom-control {
+    left: -80px;
+}
+
+.carousel-control-next.custom-control {
+    right: -80px;
+}
+
+/* ================= CERRAR ================= */
+
+.custom-close {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1056;
+    filter: invert(1);
+}
